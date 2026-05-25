@@ -5,4 +5,4 @@ nixPkgs = ["nodejs_22", "python3", "gcc", "gnumake"]
 cmds = ["npm install --cache /tmp/npm-cache --ignore-scripts=false"]
 
 [phases.build]
-cmds = ["npm run build:server"]
+cmds = ["npm run build:server", "cp -r client/dist server/dist/public"]
