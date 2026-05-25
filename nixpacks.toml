@@ -1,3 +1,4 @@
+# cache-bust: 2026-05-25T19:55
 [phases.setup]
 nixPkgs = ["nodejs_22", "python3", "gcc", "gnumake"]
 
