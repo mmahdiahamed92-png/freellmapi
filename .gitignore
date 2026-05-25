@@ -13,3 +13,5 @@ server/data/
 # Personal deployment scripts (contain keys/credentials — kept local)
 deploy-pi.sh
 update-hermes.sh
+migrate-keys.ps1
+SKILL-for-claude.md
